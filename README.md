@@ -20,6 +20,3 @@ Open `index.html` in a modern browser. Transactions and the theme preference are
 - `style.css` — responsive layout, visual styles, and theme colors.
 - `script.js` — input validation, rendering, totals, local storage, filtering, deletion, and CSV export.
 
-## AI assistance
-
-AI assistance was used to interpret the assignment details in the supplied images, scaffold the HTML/CSS/JavaScript implementation, and draft this README. Review the source files and make sure you can explain the form validation, event handlers, local storage, and DOM rendering before submitting the project.
